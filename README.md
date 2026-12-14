@@ -24,7 +24,7 @@ Engineering leader and mobile-first software engineer. I've spent years shipping
 
 ### 📫 Find me
 
-[![Website](https://img.shields.io/badge/jlroberts.me-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jlroberts.me)
+[![Website](https://img.shields.io/badge/jlroberts.me-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jlroberts.me/x)
 [![X](https://img.shields.io/badge/@codetheliar-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/codetheliar)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jlroberts1)
 [![YouTube](https://img.shields.io/badge/YouTube-CC0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/codecrashes)
